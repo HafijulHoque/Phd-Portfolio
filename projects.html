@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Hafijul Hoque Chowdhury</title>
+  <meta name="description" content="Selected engineering, systems, and research projects by Hafijul Hoque Chowdhury.">
+  <meta name="author" content="Hafijul Hoque Chowdhury">
+
+  <!-- Google Fonts: Lora (Serif) & Inter (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">Hafijul Hoque Chowdhury</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#news" class="nav-link">News</a></li>
+          <li><a href="index.html#research" class="nav-link">Research</a></li>
+          <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="index.html#education" class="nav-link">Education</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="assets/1780372798188-Academic_Resume.pdf" class="nav-link nav-cv-link" target="_blank" rel="noopener noreferrer">CV</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-block">
+      <h1 class="page-title">Projects</h1>
+      <p class="section-intro-text">
+        These are some of the projects developed during my undergraduate studies.
+      </p>
+
+      <div class="project-cards-container">
+
+        <!-- Project 1: Ray Tracing -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/RaY-tracing.png" alt="Ray Tracing" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Ray Tracing</h2>
+            <p class="project-card-subtitle">Photorealistic 3D Scene Rendering Engine</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">C++</span>
+              <span class="tech-pill">OpenGL</span>
+            </div>
+
+            <p class="project-card-desc">
+              Built a ray tracer from scratch in C++ that generates photorealistic images of 3D scenes with realistic lighting, shadows, and recursive reflections.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Implemented ray-object intersection algorithms for 3D geometric primitives.</li>
+              <li>Calculated lighting using Phong illumination, dynamic shadows, and recursive specular reflections.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/Ray-Tracing" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Xv6 Memory Management -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/XV6.jpeg" alt="Xv6 Memory Management" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Xv6 Memory Management</h2>
+            <p class="project-card-subtitle">Demand Paging &amp; Page Replacement for xv6 Operating System</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">xv6 OS</span>
+              <span class="tech-pill">Operating Systems</span>
+            </div>
+
+            <p class="project-card-desc">
+              Extended xv6's memory management by implementing a demand paging system with FIFO page replacement.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Allows user processes to utilize more virtual memory than available physical memory by swapping pages to and from disk.</li>
+              <li>Implemented page fault interrupts, swap space management, and FIFO eviction algorithms.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/XV6-Memory_management" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Xv6 Threading -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/1780373134650-xv6.jpeg" alt="Xv6 Threading" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Xv6 Threading</h2>
+            <p class="project-card-subtitle">Kernel-Level Concurrent Threading Engine for xv6</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">xv6 OS</span>
+              <span class="tech-pill">Concurrency</span>
+            </div>
+
+            <p class="project-card-desc">
+              Added kernel-level threading support to xv6, an OS that natively lacks thread support.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Enables concurrent execution within a single process sharing address space.</li>
+              <li>Implemented user-level thread creation primitives, kernel thread scheduling, and synchronization locks.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/XV6-Threading" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: UrbanNest -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/UrbanNest.jpeg" alt="UrbanNest" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">UrbanNest</h2>
+            <p class="project-card-subtitle">Full-Stack Real Estate Marketplace &amp; Apartment Platform</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">MongoDB</span>
+              <span class="tech-pill">Docker</span>
+            </div>
+
+            <p class="project-card-desc">
+              A full-stack apartment marketplace where users can list, browse, and filter properties for rent or sale.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Built responsive user interfaces with React and RESTful backend APIs with Node.js &amp; MongoDB.</li>
+              <li>Enables property search, custom filtering, user authentication, and owner communications.</li>
+              <li>Containerized services using Docker for automated multi-container deployment.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/UrbanNest" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="http://urban-nest-2.vercel.app" target="_blank" rel="noopener noreferrer" class="proj-action-link">[Live Demo]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Catch The Egg -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/Catch_the_egg.png" alt="Catch The Egg" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Catch The Egg</h2>
+            <p class="project-card-subtitle">Classic 2D Arcade Game Built in OpenGL</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">OpenGL</span>
+              <span class="tech-pill">Game Engine</span>
+            </div>
+
+            <p class="project-card-desc">
+              Recreated the classic "Catch the Egg" arcade game in C with OpenGL completely from scratch.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Designed 2D graphics rendering loops, collision detection algorithms, and interactive physics.</li>
+              <li>Implemented game state management, scoring mechanisms, and keyboard event handling.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/CATCH-THE-EGG" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: Football Player Manager -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/JavaFX.png" alt="Football Player Manager" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Football Player Manager</h2>
+            <p class="project-card-subtitle">Desktop Club Management &amp; Live Transfer Market System</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">JavaFX</span>
+              <span class="tech-pill">Java Networking</span>
+            </div>
+
+            <p class="project-card-desc">
+              Built a JavaFX desktop club management application powered by multi-threaded Java socket networking.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Clubs connect to a local server to manage rosters, view player statistics, and initiate transactions.</li>
+              <li>Real-time synchronization across connected client sessions for a live player transfer market.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/Football_Manager" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 7: Rotten Mangoes -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/Rotten_tomato.jpeg" alt="Rotten Mangoes" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Rotten Mangoes</h2>
+            <p class="project-card-subtitle">Movie Rating, Review &amp; E-Commerce Platform</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">HTML/CSS</span>
+              <span class="tech-pill">Bootstrap</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Oracle DB</span>
+            </div>
+
+            <p class="project-card-desc">
+              Built a movie review platform where users rate films, engage with reviews, and buy merchandise.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Integrated Oracle Relational Database for catalog indexing, reviews, user watchlists, and orders.</li>
+              <li>Designed responsive interfaces for movie discovery, community ratings, and e-commerce checkout.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/Rotten-Mangoes" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 8: Subset of C Compiler -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/Compiler.png" alt="Subset of C Compiler" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Subset of C Compiler</h2>
+            <p class="project-card-subtitle">Full Compilation Pipeline for a C Language Subset</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">Flex</span>
+              <span class="tech-pill">Bison</span>
+              <span class="tech-pill">Compilers</span>
+            </div>
+
+            <p class="project-card-desc">
+              Built a subset of a C compiler from scratch, covering the complete end-to-end compilation pipeline.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Implemented symbol table structures, lexical analysis using Flex, and syntax/semantic analysis via Bison.</li>
+              <li>Generated 8086 assembly intermediate code with semantic error checking and scope handling.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/CSE-310-COMPILER_SESSIONAL/tree/master" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 9: 4-bit MIPS Processor -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/MIPS.jpg" alt="4-bit MIPS Processor" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">4-bit MIPS Processor</h2>
+            <p class="project-card-subtitle">Computer Architecture Design on Hardware &amp; Simulation</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">ATmega32</span>
+              <span class="tech-pill">C</span>
+              <span class="tech-pill">Logisim</span>
+              <span class="tech-pill">Computer Architecture</span>
+            </div>
+
+            <p class="project-card-desc">
+              Designed and built computer architecture components from the ground up in simulation and hardware.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Engineered ALU components, floating point adder circuits, and control units in Logisim simulator.</li>
+              <li>Constructed physical hardware prototype using IC chips, breadboards, and ATmega32 microcontrollers.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/CSE-306-COMPUTER_ARCHITECTURE_SESSIONAL" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 10: MediAppt -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/MediAppt.jpg" alt="MediAppt" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">MediAppt</h2>
+            <p class="project-card-subtitle">Telemedicine Clinic Management Backend Infrastructure</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">Spring Boot</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">REST API</span>
+            </div>
+
+            <p class="project-card-desc">
+              Backend service for a telemedicine platform supporting appointment booking and clinic management.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Designed REST APIs in Spring Boot backed by PostgreSQL for appointment scheduling and digital prescriptions.</li>
+              <li>Implemented patient medical history persistence and doctor availability management workflows.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/MediAppt-backend" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://mediappt-backend.onrender.com" target="_blank" rel="noopener noreferrer" class="proj-action-link">[Live API]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 11: FNN From Scratch -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/FNN.avif" alt="FNN From Scratch" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">FNN From Scratch</h2>
+            <p class="project-card-subtitle">Custom Neural Network Framework in Pure Python</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">PyTorch</span>
+              <span class="tech-pill">Deep Learning</span>
+            </div>
+
+            <p class="project-card-desc">
+              Built a fully connected neural network from scratch in Python with custom gradient propagation.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Implemented forward/backward propagation math, dropout regularization, and Adam optimizer from scratch.</li>
+              <li>Achieved classification accuracy comparable to an equivalent PyTorch model on Fashion-MNIST dataset.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://colab.research.google.com/drive/1iK6JEvz8WfT0_Bubmn1OSzr9bQcEwZor?usp=sharing" target="_blank" rel="noopener noreferrer" class="proj-action-link">[Google Colab Notebook]</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 12: Pneumonia Detection -->
+        <article class="project-card-featured">
+          <div class="project-card-media">
+            <img src="assets/ML_Project.png" alt="Pneumonia Detection" class="project-card-img">
+          </div>
+          <div class="project-card-body">
+            <h2 class="project-card-header-title">Pneumonia Detection via Multi-Scale Transformer</h2>
+            <p class="project-card-subtitle">Deep Learning Vision Transformer for Chest X-Ray Analysis</p>
+            
+            <div class="project-card-pills">
+              <span class="tech-pill">PyTorch</span>
+              <span class="tech-pill">Transformer</span>
+              <span class="tech-pill">Vision Transformer (ViT)</span>
+            </div>
+
+            <p class="project-card-desc">
+              Explored pneumonia detection from chest X-rays combining ResNet and Vision Transformer backbones.
+            </p>
+
+            <ul class="project-card-bullet-list">
+              <li>Combined CNN feature extraction with Vision Transformers (ViT) using dynamic feature fusion.</li>
+              <li>Evaluated five architectural variations to improve performance over multi-scale baseline models.</li>
+            </ul>
+
+            <div class="project-card-footer-links">
+              <a href="https://github.com/HafijulHoque/ML-term-paper" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; Hafijul Hoque Chowdhury. Personal Academic Website.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
