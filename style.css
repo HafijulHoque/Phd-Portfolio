@@ -9,20 +9,27 @@
   --text-primary: #000000;
   --text-secondary: #000000;
   --text-muted: #000000;
-  
-  --accent-color: #0f2942;       /* Deep Academic Navy for headings/brand */
-  --accent-link: #1e40af;        /* Classic Academic Blue for links */
+
+  --accent-color: #0f2942;
+  /* Deep Academic Navy for headings/brand */
+  --accent-link: #1e40af;
+  /* Classic Academic Blue for links */
+  --header-purple: #7e22ce;
+  /* Rich Purple for all section headers */
   --border-color: #e5e7eb;
 
   --font-serif: 'Lora', Georgia, serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 
-  --max-width: 900px;            /* Optimal academic reading width */
+  --max-width: 900px;
+  /* Optimal academic reading width */
   --header-height: 64px;
 }
 
 /* Reset */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -51,7 +58,10 @@ body {
 }
 
 /* Typography */
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   font-family: var(--font-serif);
   color: #000000;
   font-weight: 700;
@@ -171,11 +181,11 @@ strong {
 
 .section-heading {
   font-size: 1.5rem;
-  color: #000000;
+  color: #7e22ce !important;
   font-weight: 700;
   margin-bottom: 1.5rem;
   padding-bottom: 0.35rem;
-  border-bottom: 2px solid #000000;
+  border-bottom: 2px solid #7e22ce !important;
   display: inline-block;
 }
 
@@ -301,17 +311,40 @@ strong {
   font-family: var(--font-serif);
   font-size: 1.25rem;
   font-weight: 700;
-  color: #000000;
+  color: #000000 !important;
   margin-bottom: 1.25rem;
   padding-bottom: 0.35rem;
   border-bottom: 1px solid var(--border-color);
 }
 
-.pub-entry {
-  margin-bottom: 1.75rem;
+.research-card,
+.exp-card,
+.pub-entry,
+.exp-entry {
+  background-color: #faf5ff !important;
+  border: 1px solid #f3e8ff !important;
+  border-left: 5px solid #7e22ce !important;
+  border-radius: 12px !important;
+  padding: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+  box-shadow: 0 4px 12px rgba(126, 34, 206, 0.05) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.pub-entry:last-child {
+.research-card:hover,
+.exp-card:hover,
+.pub-entry:hover,
+.exp-entry:hover {
+  transform: translateY(-3px);
+  border-color: #c084fc !important;
+  border-left-color: #9333ea !important;
+  box-shadow: 0 8px 20px rgba(126, 34, 206, 0.16) !important;
+}
+
+.research-card:last-child,
+.exp-card:last-child,
+.pub-entry:last-child,
+.exp-entry:last-child {
   margin-bottom: 0;
 }
 
@@ -331,29 +364,38 @@ strong {
 }
 
 .status-tag {
-  font-size: 0.75rem;
+  font-size: 0.775rem;
   font-weight: 700;
-  padding: 0.15rem 0.5rem;
-  border-radius: 3px;
-  margin-left: 0.5rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  margin-left: 0.4rem;
   font-family: var(--font-sans);
   display: inline-block;
+  line-height: 1.2;
 }
 
 .status-review {
-  background-color: #fef3c7;
-  color: #92400e;
+  background-color: #fef3c7 !important;
+  color: #78350f !important;
+  border: 1px solid #fde047 !important;
 }
 
 .status-ongoing {
   background-color: #dcfce7 !important;
-  color: #15803d !important;
-  border: 1px solid #bbf7d0 !important;
+  color: #14532d !important;
+  border: 1px solid #86efac !important;
 }
 
 .status-accepted {
-  background-color: #dcfce7;
-  color: #166534;
+  background-color: #dcfce7 !important;
+  color: #14532d !important;
+  border: 1px solid #86efac !important;
+}
+
+.status-thesis {
+  background-color: #f3e8ff !important;
+  color: #5b21b6 !important;
+  border: 1px solid #c084fc !important;
 }
 
 .pub-supervisor-line {
@@ -405,10 +447,11 @@ strong {
 }
 
 .abstract-box {
-  margin-top: 0.65rem;
-  padding: 0.75rem 1rem;
+  margin-top: 0.75rem;
+  padding: 0.85rem 1rem;
   background-color: var(--bg-subtle);
-  border-left: 2px solid #000000;
+  border-left: 3px solid var(--header-purple, #7e22ce);
+  border-radius: 4px;
   font-size: 0.875rem;
   color: #000000;
   line-height: 1.6;
@@ -471,14 +514,16 @@ strong {
   margin-bottom: 0.35rem;
 }
 
-.courses-bullets, .exp-bullets {
+.courses-bullets,
+.exp-bullets {
   padding-left: 1.2rem;
   font-size: 0.9rem;
   color: #000000;
   margin-bottom: 0;
 }
 
-.courses-bullets li, .exp-bullets li {
+.courses-bullets li,
+.exp-bullets li {
   margin-bottom: 0.25rem;
   color: #000000;
 }
@@ -524,7 +569,7 @@ strong {
 /* PROJECTS PAGE DESIGN */
 .page-title {
   font-size: 2.25rem;
-  color: #000000;
+  color: #7e22ce !important;
   font-weight: 700;
   margin-bottom: 0.5rem;
 }
@@ -651,7 +696,8 @@ strong {
   font-size: 1.2rem;
   font-weight: 800;
   letter-spacing: 0.05em;
-  color: #9333ea; /* Vibrant purple accent heading */
+  color: #7e22ce !important;
+  /* Vibrant purple accent heading */
   text-transform: uppercase;
   margin-bottom: 1.5rem;
 }
@@ -816,7 +862,8 @@ strong {
     gap: 0.25rem;
   }
 
-  .exp-header, .edu-header {
+  .exp-header,
+  .edu-header {
     flex-direction: column;
     align-items: flex-start;
   }

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,10 +11,13 @@
   <!-- Google Fonts: Lora (Serif) & Inter (Sans-Serif) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- NAVIGATION HEADER -->
@@ -31,7 +35,8 @@
           <li><a href="index.html#experience" class="nav-link">Experience</a></li>
           <li><a href="index.html#education" class="nav-link">Education</a></li>
           <li><a href="projects.html" class="nav-link active">Projects</a></li>
-          <li><a href="assets/1780372798188-Academic_Resume.pdf" class="nav-link nav-cv-link" target="_blank" rel="noopener noreferrer">CV</a></li>
+          <li><a href="assets/1780372798188-Academic_Resume.pdf" class="nav-link nav-cv-link" target="_blank"
+              rel="noopener noreferrer">CV</a></li>
         </ul>
       </nav>
 
@@ -45,7 +50,7 @@
 
   <main class="container">
     <section class="section-block">
-      <h1 class="page-title">Projects</h1>
+      <h1 class="page-title" style="color: #7e22ce;">Projects</h1>
       <p class="section-intro-text">
         These are some of the projects developed during my undergraduate studies.
       </p>
@@ -60,23 +65,26 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Ray Tracing</h2>
             <p class="project-card-subtitle">Photorealistic 3D Scene Rendering Engine</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">C++</span>
               <span class="tech-pill">OpenGL</span>
             </div>
 
             <p class="project-card-desc">
-              Built a ray tracer from scratch in C++ that generates photorealistic images of 3D scenes with realistic lighting, shadows, and recursive reflections.
+              Built a ray tracer from scratch in C++ that generates photorealistic images of 3D scenes with realistic
+              lighting, shadows, and recursive reflections.
             </p>
 
             <ul class="project-card-bullet-list">
               <li>Implemented ray-object intersection algorithms for 3D geometric primitives.</li>
-              <li>Calculated lighting using Phong illumination, dynamic shadows, and recursive specular reflections.</li>
+              <li>Calculated lighting using Phong illumination, dynamic shadows, and recursive specular reflections.
+              </li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/Ray-Tracing" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/Ray-Tracing" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -89,7 +97,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Xv6 Memory Management</h2>
             <p class="project-card-subtitle">Demand Paging &amp; Page Replacement for xv6 Operating System</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">C</span>
               <span class="tech-pill">xv6 OS</span>
@@ -101,12 +109,14 @@
             </p>
 
             <ul class="project-card-bullet-list">
-              <li>Allows user processes to utilize more virtual memory than available physical memory by swapping pages to and from disk.</li>
+              <li>Allows user processes to utilize more virtual memory than available physical memory by swapping pages
+                to and from disk.</li>
               <li>Implemented page fault interrupts, swap space management, and FIFO eviction algorithms.</li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/XV6-Memory_management" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/XV6-Memory_management" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -119,7 +129,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Xv6 Threading</h2>
             <p class="project-card-subtitle">Kernel-Level Concurrent Threading Engine for xv6</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">C</span>
               <span class="tech-pill">xv6 OS</span>
@@ -132,11 +142,13 @@
 
             <ul class="project-card-bullet-list">
               <li>Enables concurrent execution within a single process sharing address space.</li>
-              <li>Implemented user-level thread creation primitives, kernel thread scheduling, and synchronization locks.</li>
+              <li>Implemented user-level thread creation primitives, kernel thread scheduling, and synchronization
+                locks.</li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/XV6-Threading" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/XV6-Threading" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -149,7 +161,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">UrbanNest</h2>
             <p class="project-card-subtitle">Full-Stack Real Estate Marketplace &amp; Apartment Platform</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">Node.js</span>
               <span class="tech-pill">React</span>
@@ -168,8 +180,10 @@
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/UrbanNest" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
-              <a href="http://urban-nest-2.vercel.app" target="_blank" rel="noopener noreferrer" class="proj-action-link">[Live Demo]</a>
+              <a href="https://github.com/HafijulHoque/UrbanNest" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
+              <a href="http://urban-nest-2.vercel.app" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[Live Demo]</a>
             </div>
           </div>
         </article>
@@ -182,7 +196,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Catch The Egg</h2>
             <p class="project-card-subtitle">Classic 2D Arcade Game Built in OpenGL</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">C</span>
               <span class="tech-pill">OpenGL</span>
@@ -199,7 +213,8 @@
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/CATCH-THE-EGG" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/CATCH-THE-EGG" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -212,7 +227,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Football Player Manager</h2>
             <p class="project-card-subtitle">Desktop Club Management &amp; Live Transfer Market System</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">Java</span>
               <span class="tech-pill">JavaFX</span>
@@ -224,12 +239,14 @@
             </p>
 
             <ul class="project-card-bullet-list">
-              <li>Clubs connect to a local server to manage rosters, view player statistics, and initiate transactions.</li>
+              <li>Clubs connect to a local server to manage rosters, view player statistics, and initiate transactions.
+              </li>
               <li>Real-time synchronization across connected client sessions for a live player transfer market.</li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/Football_Manager" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/Football_Manager" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -242,7 +259,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Rotten Mangoes</h2>
             <p class="project-card-subtitle">Movie Rating, Review &amp; E-Commerce Platform</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">HTML/CSS</span>
               <span class="tech-pill">Bootstrap</span>
@@ -260,7 +277,8 @@
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/Rotten-Mangoes" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/Rotten-Mangoes" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -273,7 +291,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Subset of C Compiler</h2>
             <p class="project-card-subtitle">Full Compilation Pipeline for a C Language Subset</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">C</span>
               <span class="tech-pill">Flex</span>
@@ -286,12 +304,14 @@
             </p>
 
             <ul class="project-card-bullet-list">
-              <li>Implemented symbol table structures, lexical analysis using Flex, and syntax/semantic analysis via Bison.</li>
+              <li>Implemented symbol table structures, lexical analysis using Flex, and syntax/semantic analysis via
+                Bison.</li>
               <li>Generated 8086 assembly intermediate code with semantic error checking and scope handling.</li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/CSE-310-COMPILER_SESSIONAL/tree/master" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/CSE-310-COMPILER_SESSIONAL/tree/master" target="_blank"
+                rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -304,7 +324,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">4-bit MIPS Processor</h2>
             <p class="project-card-subtitle">Computer Architecture Design on Hardware &amp; Simulation</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">ATmega32</span>
               <span class="tech-pill">C</span>
@@ -318,11 +338,13 @@
 
             <ul class="project-card-bullet-list">
               <li>Engineered ALU components, floating point adder circuits, and control units in Logisim simulator.</li>
-              <li>Constructed physical hardware prototype using IC chips, breadboards, and ATmega32 microcontrollers.</li>
+              <li>Constructed physical hardware prototype using IC chips, breadboards, and ATmega32 microcontrollers.
+              </li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/CSE-306-COMPUTER_ARCHITECTURE_SESSIONAL" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/CSE-306-COMPUTER_ARCHITECTURE_SESSIONAL" target="_blank"
+                rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -335,7 +357,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">MediAppt</h2>
             <p class="project-card-subtitle">Telemedicine Clinic Management Backend Infrastructure</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">Spring Boot</span>
               <span class="tech-pill">PostgreSQL</span>
@@ -347,13 +369,16 @@
             </p>
 
             <ul class="project-card-bullet-list">
-              <li>Designed REST APIs in Spring Boot backed by PostgreSQL for appointment scheduling and digital prescriptions.</li>
+              <li>Designed REST APIs in Spring Boot backed by PostgreSQL for appointment scheduling and digital
+                prescriptions.</li>
               <li>Implemented patient medical history persistence and doctor availability management workflows.</li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/MediAppt-backend" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
-              <a href="https://mediappt-backend.onrender.com" target="_blank" rel="noopener noreferrer" class="proj-action-link">[Live API]</a>
+              <a href="https://github.com/HafijulHoque/MediAppt-backend" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
+              <a href="https://mediappt-backend.onrender.com" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[Live API]</a>
             </div>
           </div>
         </article>
@@ -366,7 +391,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">FNN From Scratch</h2>
             <p class="project-card-subtitle">Custom Neural Network Framework in Pure Python</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">Python</span>
               <span class="tech-pill">PyTorch</span>
@@ -378,12 +403,15 @@
             </p>
 
             <ul class="project-card-bullet-list">
-              <li>Implemented forward/backward propagation math, dropout regularization, and Adam optimizer from scratch.</li>
-              <li>Achieved classification accuracy comparable to an equivalent PyTorch model on Fashion-MNIST dataset.</li>
+              <li>Implemented forward/backward propagation math, dropout regularization, and Adam optimizer from
+                scratch.</li>
+              <li>Achieved classification accuracy comparable to an equivalent PyTorch model on Fashion-MNIST dataset.
+              </li>
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://colab.research.google.com/drive/1iK6JEvz8WfT0_Bubmn1OSzr9bQcEwZor?usp=sharing" target="_blank" rel="noopener noreferrer" class="proj-action-link">[Google Colab Notebook]</a>
+              <a href="https://colab.research.google.com/drive/1iK6JEvz8WfT0_Bubmn1OSzr9bQcEwZor?usp=sharing"
+                target="_blank" rel="noopener noreferrer" class="proj-action-link">[Google Colab Notebook]</a>
             </div>
           </div>
         </article>
@@ -396,7 +424,7 @@
           <div class="project-card-body">
             <h2 class="project-card-header-title">Pneumonia Detection via Multi-Scale Transformer</h2>
             <p class="project-card-subtitle">Deep Learning Vision Transformer for Chest X-Ray Analysis</p>
-            
+
             <div class="project-card-pills">
               <span class="tech-pill">PyTorch</span>
               <span class="tech-pill">Transformer</span>
@@ -413,7 +441,8 @@
             </ul>
 
             <div class="project-card-footer-links">
-              <a href="https://github.com/HafijulHoque/ML-term-paper" target="_blank" rel="noopener noreferrer" class="proj-action-link">[GitHub]</a>
+              <a href="https://github.com/HafijulHoque/ML-term-paper" target="_blank" rel="noopener noreferrer"
+                class="proj-action-link">[GitHub]</a>
             </div>
           </div>
         </article>
@@ -430,4 +459,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
